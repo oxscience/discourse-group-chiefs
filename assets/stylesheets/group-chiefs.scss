@@ -1,0 +1,27 @@
+.group-chiefs-panel {
+  margin-top: 2em;
+  padding: 1em;
+  border: 1px solid var(--primary-low);
+  border-radius: 4px;
+  background: var(--secondary);
+
+  h3 {
+    margin-top: 0;
+    color: var(--primary);
+  }
+
+  .control-group {
+    margin-bottom: 1em;
+  }
+
+  .control-instructions {
+    margin-top: 0.25em;
+    color: var(--primary-medium);
+  }
+
+  .alert.alert-warning {
+    padding: 0.5em 1em;
+    background: var(--highlight-bg);
+    border-radius: 4px;
+  }
+}

@@ -1,0 +1,34 @@
+de:
+  site_settings:
+    group_chiefs_enabled: "Group Chiefs Plugin aktivieren"
+    group_chiefs_min_members: "Mindestanzahl Mitglieder fuer Audit"
+    group_chiefs_chief_must_be_owner: "Chief muss Group Owner sein"
+    group_chiefs_inactive_days_threshold: "Tage ohne Login bis 'inaktiv'"
+    group_chiefs_top_contributors_count: "Anzahl Top-Beitraeger im Report"
+    group_chiefs_top_topics_count: "Anzahl heisser Topics im Report"
+    group_chiefs_pm_title_prefix: "Praefix fuer DM-Titel"
+
+  group_chiefs:
+    pm:
+      title: "%{prefix}: %{group_name} (%{period})"
+      greeting: "Hallo %{chief_username},"
+      intro: "hier ist dein Audit fuer **%{group_name}**, Berichtszeitraum %{period}."
+      sections:
+        numbers: "Zahlen auf einen Blick"
+        contributors: "Top-Beitraeger"
+        inactive: "Braucht vielleicht Ansprache"
+        topics: "Heisseste Topics"
+        actions: "Was du diese Woche tun koenntest"
+        footer: "Audit-Einstellungen: %{settings_link}"
+      metrics:
+        members: "**Mitglieder:** %{count} (+%{joined} / -%{left})"
+        topics_replies: "**Neue Topics:** %{topics} - **Antworten:** %{replies} - **Likes:** %{likes}"
+        inactive_count: "**Inaktiv seit %{days} Tagen:** %{count} User"
+      empty_states:
+        no_contributors: "_Keine Posts im Berichtszeitraum._"
+        no_inactive: "_Keine inaktiven Mitglieder._"
+        no_topics: "_Keine neuen Topics._"
+      actions_default:
+        - "Die inaktiven Mitglieder mit einer persoenlichen DM reaktivieren."
+        - "Top-Beitraeger oeffentlich anerkennen (Post-Reaktion oder Reply)."
+        - "Heisseste Diskussion aufgreifen und vertiefen."

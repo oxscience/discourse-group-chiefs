@@ -1,0 +1,28 @@
+group_chiefs:
+  group_chiefs_enabled:
+    default: true
+    client: true
+  group_chiefs_min_members:
+    default: 3
+    min: 1
+    max: 100
+    description: "Audit wird nur fuer Gruppen mit mindestens N Mitgliedern erstellt."
+  group_chiefs_chief_must_be_owner:
+    default: true
+    description: "Wenn aktiv, muss der Chief auch Group Owner sein."
+  group_chiefs_inactive_days_threshold:
+    default: 30
+    min: 7
+    max: 180
+    description: "Ab wieviel Tagen ohne Login gilt ein Mitglied als inaktiv."
+  group_chiefs_top_contributors_count:
+    default: 5
+    min: 1
+    max: 20
+  group_chiefs_top_topics_count:
+    default: 3
+    min: 1
+    max: 10
+  group_chiefs_pm_title_prefix:
+    default: "Wochen-Audit"
+    description: "Praefix fuer den DM-Titel an den Chief."

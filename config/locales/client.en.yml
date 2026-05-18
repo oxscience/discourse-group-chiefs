@@ -1,0 +1,16 @@
+en:
+  js:
+    group_chiefs:
+      title: "Group Audit"
+      enabled: "Enable audit"
+      chief: "Chief"
+      chief_help: "Must be a group owner. Receives the audit report via DM."
+      frequency: "Frequency"
+      frequency_weekly: "Weekly"
+      frequency_biweekly: "Biweekly"
+      frequency_monthly: "Monthly"
+      send_now: "Send audit now"
+      send_now_success: "Audit has been sent."
+      send_now_error: "Error: %{error}"
+      last_audit_at: "Last sent: %{at}"
+      no_owners: "This group has no owners yet. Please add an owner first."

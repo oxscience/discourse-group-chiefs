@@ -1,0 +1,16 @@
+de:
+  js:
+    group_chiefs:
+      title: "Group Audit"
+      enabled: "Audit aktivieren"
+      chief: "Chief"
+      chief_help: "Muss Group Owner sein. Bekommt regelmaessig den Audit-Report per DM."
+      frequency: "Frequenz"
+      frequency_weekly: "Woechentlich"
+      frequency_biweekly: "Zweiwoechentlich"
+      frequency_monthly: "Monatlich"
+      send_now: "Audit jetzt senden"
+      send_now_success: "Audit wurde gesendet."
+      send_now_error: "Fehler beim Senden: %{error}"
+      last_audit_at: "Zuletzt gesendet: %{at}"
+      no_owners: "Diese Gruppe hat noch keine Owner. Bitte erst einen Owner setzen."

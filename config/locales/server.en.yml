@@ -1,0 +1,34 @@
+en:
+  site_settings:
+    group_chiefs_enabled: "Enable Group Chiefs plugin"
+    group_chiefs_min_members: "Minimum members required for audit"
+    group_chiefs_chief_must_be_owner: "Chief must be a group owner"
+    group_chiefs_inactive_days_threshold: "Days without login until 'inactive'"
+    group_chiefs_top_contributors_count: "Number of top contributors in report"
+    group_chiefs_top_topics_count: "Number of hot topics in report"
+    group_chiefs_pm_title_prefix: "Prefix for DM title"
+
+  group_chiefs:
+    pm:
+      title: "%{prefix}: %{group_name} (%{period})"
+      greeting: "Hi %{chief_username},"
+      intro: "here is your audit for **%{group_name}**, period %{period}."
+      sections:
+        numbers: "Numbers at a glance"
+        contributors: "Top contributors"
+        inactive: "May need outreach"
+        topics: "Hottest topics"
+        actions: "What you could do this week"
+        footer: "Audit settings: %{settings_link}"
+      metrics:
+        members: "**Members:** %{count} (+%{joined} / -%{left})"
+        topics_replies: "**New topics:** %{topics} - **Replies:** %{replies} - **Likes:** %{likes}"
+        inactive_count: "**Inactive for %{days} days:** %{count} users"
+      empty_states:
+        no_contributors: "_No posts in this period._"
+        no_inactive: "_No inactive members._"
+        no_topics: "_No new topics._"
+      actions_default:
+        - "Reach out to inactive members with a personal DM."
+        - "Publicly acknowledge top contributors (reaction or reply)."
+        - "Pick up the hottest discussion and go deeper."

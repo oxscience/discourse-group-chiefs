@@ -1,0 +1,63 @@
+{{#if this.settings}}
+  <div class="group-chiefs-panel">
+    <h3>{{i18n "group_chiefs.title"}}</h3>
+
+    <div class="control-group">
+      <label class="checkbox-label">
+        <Input
+          @type="checkbox"
+          @checked={{this.settings.audit_enabled}}
+          {{on "change" (fn this.toggleEnabled)}}
+        />
+        {{i18n "group_chiefs.enabled"}}
+      </label>
+    </div>
+
+    {{#if this.settings.audit_enabled}}
+      <div class="control-group">
+        <label>{{i18n "group_chiefs.chief"}}</label>
+        {{#if (gt this.settings.owners.length 0)}}
+          <ComboBox
+            @value={{this.selectedChiefId}}
+            @content={{this.ownerOptions}}
+            @nameProperty="username"
+            @valueProperty="id"
+            @onChange={{this.setChief}}
+          />
+          <div class="control-instructions">
+            <small>{{i18n "group_chiefs.chief_help"}}</small>
+          </div>
+        {{else}}
+          <div class="alert alert-warning">{{i18n "group_chiefs.no_owners"}}</div>
+        {{/if}}
+      </div>
+
+      <div class="control-group">
+        <label>{{i18n "group_chiefs.frequency"}}</label>
+        <ComboBox
+          @value={{this.settings.audit_frequency}}
+          @content={{this.frequencyOptions}}
+          @onChange={{this.setFrequency}}
+        />
+      </div>
+
+      {{#if this.settings.last_audit_sent_at}}
+        <div class="control-group">
+          <small>{{i18n "group_chiefs.last_audit_at" at=this.settings.last_audit_sent_at}}</small>
+        </div>
+      {{/if}}
+
+      {{#if this.settings.chief}}
+        <div class="control-group">
+          <DButton
+            @action={{this.sendNow}}
+            @label="group_chiefs.send_now"
+            @icon="paper-plane"
+            @disabled={{this.sending}}
+            class="btn-default"
+          />
+        </div>
+      {{/if}}
+    {{/if}}
+  </div>
+{{/if}}
